@@ -3,7 +3,7 @@
 
 Name:		php-channel-phpunit
 Version:		1.3
-Release:		10
+Release:		11
 Summary:		Adds phpunit channel to PEAR
 Group:		Development/PHP
 License:		BSD
